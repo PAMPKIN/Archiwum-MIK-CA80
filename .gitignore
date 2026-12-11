@@ -1,0 +1,6 @@
+# klony repozytoriów źródłowych (patrz zrodla/README.md i narzedzia/klonuj_zrodla.sh)
+zrodla/*/
+# ciasteczka do logowania – nigdy do repozytorium
+cookies*.txt
+*.part
+__pycache__/
